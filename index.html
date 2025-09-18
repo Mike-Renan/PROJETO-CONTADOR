@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Contador</title>
+</head>
+<body>
+    <div class="container">
+    <audio id="tick-sound" src="./assets/24tick.mp3.mp3" preload="auto" loop></audio>
+    <div id="display">00:00:00</div>
+    <div class="button-container">
+        <button class="stop-btn" onclick="stop()">Stop</button>
+        <button class="start-btn" onclick="start()">Start</button>
+        <button class="reset-btn" onclick="reset()">Reset</button>
+    </div>
+    </div>
+</body>
+<script src="./script.js"></script>
+</html>
